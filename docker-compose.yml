@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  api:
+    build: ./microservices/api
+    container_name: edge-api
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
